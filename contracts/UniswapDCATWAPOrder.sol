@@ -1,11 +1,11 @@
 // SPDX-License-Identifier: GPL-2.0-or-later
 pragma solidity ^0.8.20;
 
-import "../../../lib/openzeppelin-contracts/contracts/token/ERC20/IERC20.sol";
-import "../../../lib/openzeppelin-contracts/contracts/token/ERC20/utils/SafeERC20.sol";
-import "../../../lib/openzeppelin-contracts/contracts/utils/math/Math.sol";
-import "../../../lib/v2-periphery/contracts/interfaces/IUniswapV2Router02.sol";
-import "../../../lib/v2-core/contracts/interfaces/IUniswapV2Pair.sol";
+import "../lib/openzeppelin-contracts/contracts/token/ERC20/IERC20.sol";
+import "../lib/openzeppelin-contracts/contracts/token/ERC20/utils/SafeERC20.sol";
+import "../lib/openzeppelin-contracts/contracts/utils/math/Math.sol";
+import "../lib/v2-periphery/contracts/interfaces/IUniswapV2Router02.sol";
+import "../lib/v2-core/contracts/interfaces/IUniswapV2Pair.sol";
 import "./RescuableBase.sol";
 
 /**
@@ -110,7 +110,7 @@ contract UniswapDCATWAPOrder is RescuableBase {
         _;
     }
 
-    constructor(address _owner, address _router) payable {
+    constructor(address _owner, address _router) {
         owner = _owner;
         router = IUniswapV2Router02(_router);
     }
